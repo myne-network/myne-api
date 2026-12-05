@@ -1,6 +1,6 @@
 # myne Connect API
 
-Myne is the hospitality CRM at [myne.network](https://myne.network). This HTTP API is for a partner system that keeps its own data in sync with myne.
+myne is the hospitality CRM at [myne.network](https://myne.network). This HTTP API is for a partner system that keeps its own data in sync with myne.
 
 The reference is [docs.myne.network/api/brands](https://docs.myne.network/api/brands/).
 
