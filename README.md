@@ -112,9 +112,7 @@ When this brand is in a Head office group, `organisation` is present:
 
 - `role` — `venue` or `head_office`
 - `head_office_brand` — parent Head office (`id` + `name`)
-- `sibling_brands` — child brands rolled up under the head office. When `role` is `head_office`, this is the child brand list. When `role` is `venue`, it is the other child brands (excludes this brand and the head office)
-
-A head office brand usually has no subscription of its own. API and MCP authorisation use its paid plan when it has one, otherwise the organisation's paid plan or the highest paid plan among those child brands.
+- `sibling_brands` — peer venue brands (`id` + `name`; excludes this brand and the Head office)
 
 Solo brands return `organisation: null`. Resource paths stay scoped to this brand’s `id` — org fields are context only (see [Organisation (Head office group)](https://docs.myne.network/api/brands/#glossary-organisation-head-office-group)). For Collect Across Venues on evaluate, stamp brand ids on `venue_progress` match these ids.
 
